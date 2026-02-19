@@ -1,0 +1,68 @@
+﻿<UserControl x:Class="ExamplePlugin.Window1.Window1View"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:shared="clr-namespace:VisualComponents.UX.Shared;assembly=UX.Shared"
+             xmlns:local="clr-namespace:ExamplePlugin.Window1"
+             mc:Ignorable="d">
+
+    <UserControl.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="pack://application:,,,/UX.Shared;component/controls/vcthemes/vcsvgimage.xaml" />
+                <ResourceDictionary Source="pack://application:,,,/UX.Shared;component/Controls/VCThemes/ThemeDictionary.xaml"/>
+                <ResourceDictionary Source="pack://application:,,,/UX.Shared;component/Controls/VCThemes/VCButton.xaml"/>
+                <ResourceDictionary Source="pack://application:,,,/UX.Shared;component/Controls/VCThemes/VCGrid.xaml"/>
+                <ResourceDictionary Source="pack://application:,,,/UX.Shared;component/Controls/VCThemes/VCExtendedExpander.xaml"/>
+                <ResourceDictionary Source="pack://application:,,,/UX.Shared;component/Controls/VCThemes/VCExpander.xaml"/>
+                <ResourceDictionary Source="pack://application:,,,/UX.Shared;component/Controls/VCThemes/VCExtendedTextBox.xaml"/>
+                <ResourceDictionary Source="pack://application:,,,/UX.Shared;component/Controls/VCThemes/VCComboBox.xaml"/>
+                <ResourceDictionary Source="pack://application:,,,/UX.Shared;component/Controls/VCThemes/VCCheckBox.xaml"/>
+                <ResourceDictionary Source="pack://application:,,,/UX.Shared;component/Controls/VCThemes/VCToolTip.xaml"/>
+                <ResourceDictionary Source="pack://application:,,,/UX.Shared;component/Controls/VCThemes/VCScrollViewer.xaml"/>
+                <ResourceDictionary Source="pack://application:,,,/UX.Shared;component/Controls/VCThemes/VCTextBlock.xaml"/>
+                <ResourceDictionary Source="pack://application:,,,/UX.Shared;component/controls/customtooltip/headeredtooltip.xaml"/>
+                <ResourceDictionary Source="pack://application:,,,/UX.Shared;component/controls/vcthemes/vcresetabletextbox.xaml"/>
+                <ResourceDictionary Source="pack://application:,,,/UX.Shared;component/controls/vcthemes/vcrichtextbox.xaml"/>
+                <ResourceDictionary Source="pack://application:,,,/UX.Shared;component/controls/vcthemes/vclable.xaml"/>
+                <ResourceDictionary Source="pack://application:,,,/UX.Shared;component/controls/vcthemes/vctogglebutton.xaml" />
+                <ResourceDictionary Source="pack://application:,,,/UX.Shared;component/controls/vcthemes/vctoggleswitch.xaml" />
+                <ResourceDictionary Source="pack://application:,,,/UX.Shared;component/controls/vcthemes/vcimagecontenttogglebutton.xaml" />
+                <ResourceDictionary Source="pack://application:,,,/UX.Shared;component/controls/vcthemes/vctabcontrol.xaml" />
+                <shared:DesignTimeDictionary Source="../Themes/Light Theme.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </UserControl.Resources>
+
+    <Grid Style="{DynamicResource VCSimpleGridStyle}">
+
+        <Grid Margin="0,20,0,20">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="20" />
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="20" />
+            </Grid.ColumnDefinitions>
+            <StackPanel Grid.Column="1">
+                
+                
+
+              
+
+                
+
+                <Button x:Name="TestButton"
+                        Margin="0,10,0,0"
+                        Content="Test" FontSize="14"
+                        Style="{DynamicResource VCButtonStyle}" />
+
+                <Button x:Name="TestNew"
+                        
+                        Margin="0,10,0,0"
+                        Content="Test 2" FontSize="14"
+                        Style="{DynamicResource VCButtonStyle}" />
+
+            </StackPanel>
+        </Grid>
+    </Grid>
+</UserControl>
